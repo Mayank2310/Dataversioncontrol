@@ -1,0 +1,41 @@
+"conda create -p venv python==3.9 -y"   -----> To create a venv environment
+
+"conda activate venv/"                  ----> To activate the venv environment
+
+"pip install dvc"                       ---> to install dvc packages
+
+"git init"       --> initialise git
+"dvc init"       --> initialise dvc and .dvc folder will be created
+
+
+"git commit -m "dvc init"   ----> to commit the dvc init
+
+"dvc add data/data.txt "    ----> to track the file we want (data.txt) and data.txt.dvc file will be  created.
+
+md5: 368a315e36607be654bad6eae55b5865   ----> "This is a  HASH Key which is used for encryption like in blockchain."
+
+"git add data/data.txt.dvc" --> to only track the data.txt file
+
+"git add data/.gitignore" --- >
+
+In data.txt we write a  --> ## This is the second version. to check if md5 gets changed or not.
+
+"git add data/data.txt.dvc" ---> we added the second text we write in the data.txt file
+
+"git commit -m "This is the third version" 
+
+"git log" --> to check log entries
+
+" git checkout 1541b752d026d46c69297f12f3915dfa257f8f65 " ---> to check the particular commit
+
+"dvc checkout" --> In the data.txt in line 6 we had written "This is the third version" that line gets removed.
+
+"git checkout master" --. to get back to the master branch
+
+"dvc checkout" --> to get back the line 6 in the data.txt
+
+(D:\DataVersionControl\DVC\venv) D:\DataVersionControl\DVC>dvc checkout
+Building workspace index                                                                                                              |2.00 [00:00, 43.4entry/s]
+Comparing indexes                                                                                                                     |3.00 [00:00,  374entry/s]
+Applying changes                                                                                                                      |1.00 [00:00,   111file/s]
+M       data\data.txt
